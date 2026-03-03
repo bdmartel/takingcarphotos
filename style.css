@@ -1,0 +1,88 @@
+@charset "UTF-8";
+* {
+    border: medium none;
+    margin: 0;
+    padding: 0;
+}
+body{padding-bottom:50px;}
+
+#links {
+    border-bottom: 1px dotted;
+    margin-bottom: 60px;
+    margin-top: 20px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+}
+#container {
+    font-size: 19px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 750px;
+}
+
+a {
+    outline: medium none;
+    text-decoration: none;
+}
+
+#heading {
+    margin-bottom: 55px;
+    text-align: center;
+}
+h2 {
+    margin-bottom: 26px;
+}
+p {
+	border: 2px dotted #000000;
+	color: #00F;
+	font-size: 17px;
+	padding: 25px;
+}
+ul {
+    float: left;
+    margin-bottom: 30px;
+    padding: 0;
+}
+li {
+    float: left;
+    list-style: none outside none;
+    width: 250px;
+}
+li.a {
+    margin-right: 40px;
+    text-align: right;
+    width: 117px;
+}
+li.b {
+    margin-right: 20px;
+    width: 230px;
+}
+li.c {
+    margin-right: 20px;
+}
+#foot {
+    float: left;
+    margin-bottom: 75px;
+    margin-top: 60px;
+    text-align: center;
+    width: 750px;
+}
+blockquote {
+    float: left;
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: right;
+    width: 750px;
+}
+.author {
+    float: left;
+    text-align: right;
+    width: 750px;
+}
+.style1 {
+    font-size: 16px;
+}
+.style2 {
+    font-size: 17px;
+    margin-left: 20px;
+}
