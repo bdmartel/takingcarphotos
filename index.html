@@ -5,8 +5,58 @@
 <title>Taking Car photos - How to - By Daniel Rapley</title>
 <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
 <link rel="stylesheet" type="text/css" media="print" href="print.css" />
+<style>
+#password-gate {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+#password-gate form {
+    text-align: center;
+}
+#password-gate input[type="password"] {
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    margin-right: 8px;
+}
+#password-gate button {
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#password-gate .error {
+    color: red;
+    margin-top: 10px;
+}
+#site-content { display: none; }
+</style>
 </head>
 <body>
+<div id="password-gate">
+    <form onsubmit="return checkPassword()">
+        <p><strong>Please enter password to continue</strong></p>
+        <input type="password" id="pass-input" autofocus />
+        <button type="submit">Enter</button>
+        <p class="error" id="pass-error" style="display:none">Incorrect password. Please try again.</p>
+    </form>
+</div>
+<script>
+function checkPassword() {
+    var p = document.getElementById('pass-input').value;
+    if (p === 'photo123') {
+        document.getElementById('password-gate').style.display = 'none';
+        document.getElementById('site-content').style.display = 'block';
+        return false;
+    } else {
+        document.getElementById('pass-error').style.display = 'block';
+        return false;
+    }
+}
+</script>
+<div id="site-content">
 <div id="links"><a href="#" onclick="window.print()"><img alt="image" src="print.png" width="23" height="25" /> print this page</a>
   or <a href="how-to-take-car-photos.pdf"><img alt="image" src="pdf.png" width="34" height=
   "25" />download pdf</a></div>
@@ -356,6 +406,7 @@
       <span class="author"><span class="style1">--Teddy Roosevelt</span><span class="style2">1858-1919</span></span>
     </div>
   </div>
+</div>
 </body>
 </html>
 
